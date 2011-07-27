@@ -72,7 +72,7 @@ Where common special stylings are desired for elements (e.g. title labels), one
 will generally configure a `Styles` instance as desired for the use case and
 configure that on all appropriate elements:
 
-    public static final Styles titleStyles = Styles.empty().
+    public static final Styles titleStyles = Styles.none().
       set(Style.FONT, ForPlay.graphics().createFont("Helvetica", Font.Style.BOLD, 24)).
       set(Style.COLOR, 0xFF222222);
 
@@ -82,7 +82,8 @@ configure that on all appropriate elements:
 If all of the elements in a particular `Group` are meant to be customized in a
 particular way, a `Stylesheet` can be provided to the `Group` when constructed:
 
-    Stylesheet sheet = Stylesheet.empty().
-      add(Button.class, Styles.empty().set(Style.FONT, smallFont)).
-      add(Label.class, Styles.empty().set(Style.COLOR, 0xFF99CC99));
+    Stylesheet sheet = Stylesheet.builder().
+      add(Button.class, Styles.none().set(Style.FONT, smallFont)).
+      add(Label.class, Styles.none().set(Style.COLOR, 0xFF99CC99)).
+      create();
     Group group = new Group(layout, sheet);
