@@ -1,1 +1,3 @@
-Welcome to the tripleplay wiki!
+TriplePlay framework documentation:
+
+* [[Styles]]
