@@ -30,7 +30,7 @@ TPUI:
 TPAnim:
 
 * Added [Animator] `tween` to allow tweening of custom properties.
-* Added [Animator] `repatrent` for reparenting a layer during an animation.
+* Added [Animator] `reparent` for reparenting a layer during an animation.
 * Added [Flicker] for doing iOS-style flick scrolling.
 
 TPUtil:
