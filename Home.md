@@ -1,5 +1,7 @@
 TriplePlay framework documentation:
 
-* [[WidgetDemo]]
 * [[ReleaseNotes]]
 * [[Styles]]
+* [WidgetDemo]
+
+[WidgetDemo]: http://threerings.github.com/tripleplay/widgetdemo.html
