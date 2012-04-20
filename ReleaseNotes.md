@@ -63,3 +63,4 @@ I wasn't maintaining release notes back in those glorious days.
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
 [ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ToggleButton.html
+[TypedStorage]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TypedStorage.html
