@@ -1,4 +1,4 @@
 Widget Demo
 ===========
 
-<script src="widgetdemo/widgetdemo.nocache.js"></script>
+<script src="http://threerings.github.com/tripleplay/widgetdemo/widgetdemo.nocache.js"></script>
