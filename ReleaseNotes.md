@@ -15,8 +15,8 @@ TPUI:
 * Added [FlowLayout].
 * Added [AxisLayout] `stretch`.
 * Added [Style] `SHADOW_X` and `SHADOW_Y`.
-* Added [Style] `VECTOR_OUTLINE`, `OUTLINE_WIDTH`, `OUTLINE_CAP`, and `OUTLINE_JOIN`.
-* Changed [Style] `OUTLINE` to [Style] `PIXEL_OUTLINE`
+* Added [Style] `TEXT_EFFECT.vectorOutline`, `OUTLINE_WIDTH`, `OUTLINE_CAP`, and `OUTLINE_JOIN`.
+* Changed [Style] `TEXT_EFFECT.outline` to [Style] `TEXT_EFFECT.pixelOutline`
 * Added [TableLayout.Column] `copy`.
 * Added [Interface] `roots`.
 * Revamped `TextWidget` which resulted in changes to [Button] and [Label].
