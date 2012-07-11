@@ -1,6 +1,56 @@
 Release Notes
 =============
 
+TP v1.4
+-------
+
+TPUI:
+* Added [Style] `ACTION_SOUND` for playing a sound when buttons are clicked, etc.
+* Added [Style] `BACKGROUND` support to all elements (previously it only worked for `TextWidget`
+  derivatives and [Group]).
+* Added [Shim] constructor that takes `Dimension`.
+* Added [Background] `alpha` for making backgrounds translucent.
+* Added [Slider] `setWidth`.
+* Added [SizableWidget].
+* Added [TableLayout] `alignTop` and `alignBottom` for configuring vertical alignment of cell contents.
+* [Root] `wasRemoved` is now properly called when a root is removed and/or destroyed.
+
+TPAnim:
+* Added [Animator] `setAnimating`.
+* Added [Animator] `stop(Sound)`.
+* Added [Animator] `tweenVolume(Sound)`.
+* Added [Flicker] `posValue`.
+* Fixed [Animator] `repeat` which had all sorts of wacky edge case bugs.
+
+TPGame:
+* Added page turn transition (via [ScreenStack] `pageFlip`). Uses a custom shader (for real
+  3D-ness) and thus only works on GL-based backends.
+* Added flip transition (via [ScreenStack] `flip`). Uses a custom shader (for real 3D-ness) and
+  thus only works on GL-based backends.
+* Added [ScreenStack] `remove(Predicate)` for removing all screens that match a predicate.
+* Added [AbstractTransition] `onStart/onComplete`.
+* Fixed issues when screen transitions are interrupted (by starting a new transition).
+
+TPUtil:
+* Added [TypedStorage] `contains(String)` and `setFor`.
+* Added [TypedStorage] `get/set` for enums and `valueFor(String,Enum)`.
+* [TextConfig] moved from `ui` to `util`.
+
+TPFlump:
+* Beginnings of player for [Flump] animations.
+
+TPParticle:
+* New particle system. See [Demo] for examples.
+
+TPSyncDB:
+* [SyncDB] is a new system for syncing a set of persistent data across a set of clients (via a
+  server). Think syncing local game state across multiple mobile clients and/or web clients.
+  Supports offline play with accumulation of changes and merging of those changes into the shared
+  database with conflict resolution. Not fully implemented.
+
+TPDemo:
+* Extracted all of the demos into a standalone [demo] project.
+
 TP v1.3
 -------
 
@@ -66,13 +116,11 @@ TPUI:
   handling you are doing on layers in your game.
 
 TPAnim:
-
 * Added [Animator] `tween` to allow tweening of custom properties.
 * Added [Animator] `reparent` for reparenting a layer during an animation.
 * Added [Flicker] for doing iOS-style flick scrolling.
 
 TPUtil:
-
 * Added [Timer] for periodic and one-shot timers.
 * Added [Layers] `reparent`.
 * Added `long` and `double` values to [TypedStorage].
@@ -83,6 +131,7 @@ TP v1.1 and TP v1.0
 
 I wasn't maintaining release notes back in those glorious days.
 
+[AbstractTransition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/trans/AbstractTransition.html
 [AnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/AnimScreen.html
 [Animation]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animation.html
 [Animator]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animator.html
@@ -91,10 +140,12 @@ I wasn't maintaining release notes back in those glorious days.
 [BorderLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/BorderLayout.html
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
+[Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
 [Element]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Element.html
 [Field]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Field.html
 [Flicker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Flicker.html
 [FlowLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/FlowLayout.html
+[Flump]: https://github.com/threerings/flump
 [Frames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Frames.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
@@ -109,15 +160,18 @@ I wasn't maintaining release notes back in those glorious days.
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
 [ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.html
 [Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/Screen.html
+[Shim]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Shim.html
 [SimpleFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/SimpleFrames.html
+[SizableWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/SizableWidget.html
 [Slider]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Slider.html
 [Style]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.html
+[SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
 [TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TextConfig.html
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
-[ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui.html
+[ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ToggleButton.html
 [TypedStorage]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TypedStorage.html
 [UIAnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIAnimScreen.html
 [UIScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIScreen.html
