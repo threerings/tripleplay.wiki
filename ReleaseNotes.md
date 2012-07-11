@@ -163,7 +163,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
-[ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.html
+[ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.html
 [Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/Screen.html
 [Shim]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Shim.html
 [SimpleFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/SimpleFrames.html
