@@ -173,7 +173,7 @@ I wasn't maintaining release notes back in those glorious days.
 [SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
-[TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TextConfig.html
+[TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextConfig.html
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
 [ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ToggleButton.html
