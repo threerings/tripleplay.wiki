@@ -40,7 +40,7 @@ TPParticle:
 * New particle system. See [Demo] for examples.
 
 TPSound:
-* Added [Multisound].
+* Added [MultiSound].
 
 TPSyncDB:
 * [SyncDB] is a new system for syncing a set of persistent data across a set of clients (via a
@@ -157,7 +157,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger.Impl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.Impl.html
 [Logger.PlayNImpl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.PlayNImpl.html
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
-[Multisound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/Multisound.html
+[MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
 [PackedFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/PackedFrames.html
 [Pointer.Listener]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Pointer.Listener.html
 [Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
