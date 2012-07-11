@@ -36,17 +36,20 @@ TPUtil:
 * Added [TypedStorage] `get/set` for enums and `valueFor(String,Enum)`.
 * [TextConfig] moved from `ui` to `util`.
 
-TPFlump:
-* Beginnings of player for [Flump] animations.
-
 TPParticle:
 * New particle system. See [Demo] for examples.
+
+TPSound:
+* Added [Multisound].
 
 TPSyncDB:
 * [SyncDB] is a new system for syncing a set of persistent data across a set of clients (via a
   server). Think syncing local game state across multiple mobile clients and/or web clients.
   Supports offline play with accumulation of changes and merging of those changes into the shared
   database with conflict resolution. Not fully implemented.
+
+TPFlump:
+* Beginnings of player for [Flump] animations.
 
 TPDemo:
 * Extracted all of the demos into a standalone [demo] project.
@@ -154,8 +157,10 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger.Impl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.Impl.html
 [Logger.PlayNImpl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.PlayNImpl.html
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
+[Multisound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/Multisound.html
 [PackedFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/PackedFrames.html
 [Pointer.Listener]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Pointer.Listener.html
+[Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
 [ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.html
