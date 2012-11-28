@@ -1,6 +1,17 @@
 Release Notes
 =============
 
+* The complete list of [API changes] for the most recent release is available.
+
+TP v1.5
+-------
+
+* Added the `gesture` package for touch gesture recognition.
+* Added a framework for native extensions to TriplePlay (in the `platform` package), and
+  `NativeTextField` (only implemented on iOS) for overlaying a native iOS textfield onto the PlayN
+  view.
+* Added a number of new TPUI widget classes: `Menu`, `Scroller`, `Tabs`.
+
 TP v1.4
 -------
 
@@ -12,7 +23,8 @@ TPUI:
 * Added [Background] `alpha` for making backgrounds translucent.
 * Added [Slider] `setWidth`.
 * Added [SizableWidget].
-* Added [TableLayout] `alignTop` and `alignBottom` for configuring vertical alignment of cell contents.
+* Added [TableLayout] `alignTop` and `alignBottom` for configuring vertical alignment of cell
+  contents.
 * [Root] `wasRemoved` is now properly called when a root is removed and/or destroyed.
 
 TPAnim:
@@ -134,6 +146,7 @@ TP v1.1 and TP v1.0
 
 I wasn't maintaining release notes back in those glorious days.
 
+[API changes]: http://threerings.github.com/tripleplay/apidocs/changes.html
 [AbstractTransition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/trans/AbstractTransition.html
 [AnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/AnimScreen.html
 [Animation]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animation.html
