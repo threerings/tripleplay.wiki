@@ -3,6 +3,12 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.5.1
+---------
+
+* Mainly this release is to track the PlayN 1.5.1 patch release.
+* Various dependency updates: React 1.3.1, Pythagoras (inherited from PlayN) 1.3.2.
+
 TP v1.5
 -------
 
