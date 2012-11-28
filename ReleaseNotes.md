@@ -11,6 +11,7 @@ TP v1.5
   `NativeTextField` (only implemented on iOS) for overlaying a native iOS textfield onto the PlayN
   view.
 * Added a number of new TPUI widget classes: `Menu`, `Scroller`, `Tabs`.
+* Added [SoundBoard] and associated sounds for easily managing sound effects and music.
 
 TP v1.4
 -------
@@ -182,6 +183,7 @@ I wasn't maintaining release notes back in those glorious days.
 [SimpleFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/SimpleFrames.html
 [SizableWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/SizableWidget.html
 [Slider]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Slider.html
+[SoundBoard]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/SoundBoard.html
 [Style]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.html
 [SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
