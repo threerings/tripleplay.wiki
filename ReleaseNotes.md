@@ -3,6 +3,47 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.6
+-------
+
+TPUI:
+* Added [Scroller] `makeVisible`.
+* Added [LongPressButton] which supports both a normal press interaction and a long-press
+  interaction.
+* Added [AxisLayout] `CONSTRAIN` off-axis sizing policy.
+* Added [Field] `MAXIMUM_INPUT_LENGTH` style.
+* Added support for column span to [TableLayout].
+* Added [ValueLabel].
+* Added [NativeTextField] `Validator` and `Transformer` for (native) text validation and
+  transformation.
+* Added [Style] `ICON_CUDDLE` and `UNDERLINE` (the latter for underlined text).
+* Added weighting to [TableLayout] free columns, see `TableLayout.Column.free(float)`.
+
+TPAnim:
+* Added [AnimGroup] for creating a group of invoked-in-parallel of animations that are either added
+  to an [Animator] later, or are added to a serial animation chain.
+* Moved animation creation methods from [Animator] to [AnimBuilder]. [Animation] `then` now returns
+  an [AnimBuilder] which is a cleaner design.
+* Fixed bugs with repeating animations.
+* Clarified behavior of [Animator] `add` and `then`, made `then` freak out if used incorrectly.
+
+TPSound:
+* Added `release` to [MutliClip] and [Playable].
+
+TPParticle:
+* Added [Transform] `randomScale` and `randomOffset`.
+
+TPFlump:
+* Various bug fixes and small API improvements. See [API changes].
+
+TPShader:
+* `TintingShader` was removed as PlayN layers now support tinting directly.
+
+TPUtil:
+* Added [Logger] `Level.ERROR` for really serious business.
+* Added [Ref], [Destroyable] and [DestroyableList] which can simplify manual resource management.
+* Added [HUD] for easy display of debug info.
+
 TP v1.5.1
 ---------
 
@@ -155,6 +196,8 @@ I wasn't maintaining release notes back in those glorious days.
 
 [API changes]: http://threerings.github.com/tripleplay/apidocs/changes.html
 [AbstractTransition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/trans/AbstractTransition.html
+[AnimBuilder]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/AnimBuilder.html
+[AnimGroup]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/AnimGroup.html
 [AnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/AnimScreen.html
 [Animation]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animation.html
 [Animator]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animator.html
@@ -164,12 +207,15 @@ I wasn't maintaining release notes back in those glorious days.
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
 [Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
+[DestroyableList]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DestroyableList.html
+[Destroyable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Destroyable.html
 [Element]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Element.html
 [Field]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Field.html
 [Flicker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Flicker.html
 [FlowLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/FlowLayout.html
 [Flump]: https://github.com/threerings/flump
 [Frames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Frames.html
+[HUD]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/HUD.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
@@ -177,9 +223,13 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger.Impl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.Impl.html
 [Logger.PlayNImpl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.PlayNImpl.html
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
+[LongPressButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/LongPressButton.html
+[MultiClip]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiClip.html
 [MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
 [PackedFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/PackedFrames.html
+[Playable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/Playable.html
 [Pointer.Listener]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Pointer.Listener.html
+[Ref]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Ref.html
 [Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
@@ -198,6 +248,8 @@ I wasn't maintaining release notes back in those glorious days.
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
 [ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ToggleButton.html
+[Transform]: http://threerings.github.com/tripleplay/apidocs/tripleplay/particle/init/Transform.html
 [TypedStorage]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TypedStorage.html
 [UIAnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIAnimScreen.html
 [UIScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIScreen.html
+[ValueLabel]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ValueLabel.html
