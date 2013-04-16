@@ -276,6 +276,9 @@ I wasn't maintaining release notes back in those glorious days.
 [Flump]: https://github.com/threerings/flump
 [Frames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Frames.html
 [Hud]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Hud.html
+[Icon]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icon.html
+[Icons]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icons.html
+[Image]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Image.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
