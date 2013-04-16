@@ -12,29 +12,29 @@ Everywhere:
   calculations to be performed once-per-frame instead of repeatedly by half a dozen subsystems.
   Your game should be updated to use a pattern like the following:
 
-      class MyGame extends Game.Default {
-        public MyGame () {
-          super(UPDATE_RATE);
+        class MyGame extends Game.Default {
+          public MyGame () {
+            super(UPDATE_RATE);
+          }
+          public void update (int delta) {
+            _clock.update(delta);
+            _screens.update(delta);
+            _particles.update(delta);
+            _sounds.update(delta);
+            // ..etc..
+          }
+          public void paint (float alpha) {
+            _clock.paint(alpha);
+            _screens.paint(_clock);
+            _particles.paint(_clock);
+            // ..etc..
+          }
+          private Clock _clock = new Clock.Source(UPDATE_RATE);
+          private ScreenStack _screens = new ScreenStack();
+          private Particles _particles = new Particles();
+          private SoundBoard _sounds = new SoundBoard();
+          private static final int UPDATE_RATE = 33;
         }
-        public void update (int delta) {
-          _clock.update(delta);
-          _screens.update(delta);
-          _particles.update(delta);
-          _sounds.update(delta);
-          // ..etc..
-        }
-        public void paint (float alpha) {
-          _clock.paint(alpha);
-          _screens.paint(_clock);
-          _particles.paint(_clock);
-          // ..etc..
-        }
-        private Clock _clock = new Clock.Source(UPDATE_RATE);
-        private ScreenStack _screens = new ScreenStack();
-        private Particles _particles = new Particles();
-        private SoundBoard _sounds = new SoundBoard();
-        private static final int UPDATE_RATE = 33;
-      }
 
 TPUI:
 * Elements that supported icons now take an [Icon] class rather than [Image]. Use [Icons] `image`
