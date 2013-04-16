@@ -3,6 +3,62 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.7
+-------
+
+Everywhere:
+* Most `update` methods were changed to take an `int delta` to match the changes to `PlayN`, and
+  most `paint` methods were changed to take an instance of `Clock`. This allows certain
+  calculations to be performed once-per-frame instead of repeatedly by half a dozen subsystems.
+  Your game should be updated to use a pattern like the following:
+
+      class MyGame extends Game.Default {
+        public MyGame () {
+          super(UPDATE_RATE);
+        }
+        public void update (int delta) {
+          _clock.update(delta);
+          _screens.update(delta);
+          _particles.update(delta);
+          _sounds.update(delta);
+          // ..etc..
+        }
+        public void paint (float alpha) {
+          _clock.paint(alpha);
+          _screens.paint(_clock);
+          _particles.paint(_clock);
+          // ..etc..
+        }
+        private Clock _clock = new Clock.Source(UPDATE_RATE);
+        private ScreenStack _screens = new ScreenStack();
+        private Particles _particles = new Particles();
+        private SoundBoard _sounds = new SoundBoard();
+        private static final int UPDATE_RATE = 33;
+      }
+
+TPUI:
+* Elements that supported icons now take an [Icon] class rather than [Image]. Use [Icons] `image`
+  to easily turn an `Image` into an `Icon`.
+* Various new widgets. See [API changes] for full details.
+* Added [Constraints] `maxWidth`/`maxHeight`/`maxSize` constraint builders.
+* Boolean style constants can now be expressed as `Style.FOO.on` and `Style.FOO.off` in addition to
+  `Style.FOO.is(true)` and `Style.FOO.is(false)`.
+
+TPAnim:
+* Fixed bug with calling `cancel` on an animation that was just about to start. Also
+  `Animation.Handle.cancel` no longer returns a boolean value.
+* Animation durations were always specified in milliseconds, but various places in the code and
+  documentation talked about seconds. The code and documentation has all been normalized to use and
+  talk about milliseconds.
+
+TPPlatform:
+* Beginnings of native text field support for Java.
+* Various enhancements to native text field support on iOS. See [API changes].
+
+TPUtil:
+* Added [Layers] `contains`.
+* Added [Paintable].
+
 TP v1.6
 -------
 
@@ -209,6 +265,7 @@ I wasn't maintaining release notes back in those glorious days.
 [BorderLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/BorderLayout.html
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
+[Constraints]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Constraints.html
 [Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
 [DestroyableList]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DestroyableList.html
 [Destroyable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Destroyable.html
@@ -232,6 +289,7 @@ I wasn't maintaining release notes back in those glorious days.
 [MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
 [NativeTextField]: http://threerings.github.com/tripleplay/apidocs/tripleplay/platform/NativeTextField.html
 [PackedFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/PackedFrames.html
+[Paintable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Paintable.html
 [Playable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/Playable.html
 [Pointer.Listener]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Pointer.Listener.html
 [Ref]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Ref.html
