@@ -14,7 +14,7 @@ Everywhere:
 
         class MyGame extends Game.Default {
           public MyGame () {
-            super(UPDATE_RATE);
+            super(UPDATE_PERIOD);
           }
           public void update (int delta) {
             _clock.update(delta);
@@ -29,11 +29,12 @@ Everywhere:
             _particles.paint(_clock);
             // ..etc..
           }
-          private Clock _clock = new Clock.Source(UPDATE_RATE);
+          private Clock _clock = new Clock.Source(UPDATE_PERIOD);
           private ScreenStack _screens = new ScreenStack();
           private Particles _particles = new Particles();
           private SoundBoard _sounds = new SoundBoard();
-          private static final int UPDATE_RATE = 33;
+          private static final int UPDATE_RATE = 30; // FPS
+          private static final int UPDATE_PERIOD = 1000 / UPDATE_RATE;
         }
 
 TPUI:
