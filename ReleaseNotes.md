@@ -29,7 +29,7 @@ Everywhere:
             _particles.paint(_clock);
             // ..etc..
           }
-          private Clock _clock = new Clock.Source(UPDATE_PERIOD);
+          private Clock.Source _clock = new Clock.Source(UPDATE_PERIOD);
           private ScreenStack _screens = new ScreenStack();
           private Particles _particles = new Particles();
           private SoundBoard _sounds = new SoundBoard();
