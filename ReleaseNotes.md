@@ -3,6 +3,27 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.7.1
+---------
+
+TPUI:
+* Factored [Background] insets into [Insets] class.
+* Various `Menu` improvements.
+* Added [Style] `ICON_EFFECT`.
+* Added [Interface] `destroyRoots`.
+* Added [Button] `onClick` method for easy connecting of a slot to `clicked()`. Also added
+  [LongPressButton] `onLongPress`.
+
+TPAnim:
+* Added `easeInBack` and `easeOutBack` to interpolated [Animation].
+
+TPPlatform:
+* Added [NativeTextField] `setEnabled`.
+* Fixed various keyboard issues when changing orientation.
+
+TPUtil:
+* Added [TexturePacker], [Inflater], [Deflater].
+
 TP v1.7
 -------
 
@@ -267,6 +288,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
 [Constraints]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Constraints.html
+[Deflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Deflater.html
 [Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
 [DestroyableList]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DestroyableList.html
 [Destroyable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Destroyable.html
@@ -280,6 +302,8 @@ I wasn't maintaining release notes back in those glorious days.
 [Icon]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icon.html
 [Icons]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icons.html
 [Image]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Image.html
+[Inflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Inflater.html
+[Insets]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/util/Insets.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
@@ -314,6 +338,7 @@ I wasn't maintaining release notes back in those glorious days.
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
 [TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextConfig.html
+[TexturePacker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TexturePacker.html
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
 [ToggleButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ToggleButton.html
