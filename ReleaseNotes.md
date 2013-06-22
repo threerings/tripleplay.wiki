@@ -3,6 +3,22 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.7.2
+---------
+
+TPUI
+* Added [Element] `bindVisible` and `bindEnabled`.
+* Added [Button] `bindText` and `bindIcon`.
+* Various [NativeTextField] fixes.
+* Added [Scale9Background] `setTint`.
+* Added [Background] `croppedImage`.
+
+TPGame
+* Fixed issue where screen could spend one frame at wrong position during transitions.
+
+TPUtil
+* Added [TextConfig] `renderCX`.
+
 TP v1.7.1
 ---------
 
