@@ -3,6 +3,49 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.8
+-------
+
+TPUI
+* Revamped the way interaction is handled. This is only relevant if you extend TPUI widgets with
+  custom interactions or create your own TPUI widgets. See [Behavior] for details.
+* Added [ImageButton], a button that uses images for its up and down state.
+* Factored "parent"-ness into [Container] (out of `Elements`) plus [Container] `Mutable`.
+* Added [Box] a container that contains zero or one widgets.
+* Added [Insets] `adjust`.
+* Added [Composite] for widgets that are composed of other widgets. Made [Tabs] and [Scroller] into
+  `Composite`s.
+* Added [MenuHost] `deactivate`.
+* Added [Scroller] `BAR_FADE_SPEED`, `BAR_TOP_ALPHA` and `BAR_TYPE` styles.
+* Added [Style] `TextEffect.GRADIENT`.
+
+TPEntity:
+* Added an entity system. See [AsteroidsDemo] for example usage.
+
+TPAnim:
+* Added [AnimBuilder] `destroy(Destroyable)`, `emit(Signal,value)`.
+
+TPFlump:
+* Made [PlayMovie] respect [Movie] `speed`.
+* Factored loading into [JsonLoader] added [BinaryFlumpLoader].
+
+TPPlatform:
+* A bunch of work on and revamping of native text fields. Much of this effort went toward getting
+  them working in the Java backend, which requires running the app via SWT.
+* Added support for setting the app icon in the running Java app.
+
+TPUtil:
+* Added [Tapper] and [DoubleTapper] for simple interaction handling on a layer.
+* Added [Interpolator] `applyClamp` which ought to be the default but that would cause too much
+  trouble.
+* Added [Interpolator] `bounceOut` and `easeOutElastic`.
+* Fixed issue with empty string in [TypedStorage] `setFor`, handle removals from said sets.
+* Added [Bag], an unordered collection that may contain duplicates. Optimized for speed.
+* Added [BitVec], a bit set like `java.util.BitSet` (Java's BitSet doesn't work in GWT).
+* Added [TextStyle] and [StyledText] to replace now deprecated [TextConfig] and to work with
+  PlayN's new approach to multiline text rendering. Eventually this combo will also support "rich"
+  text (changing styles in the middle of a wrapped paragraph of text).
+
 TP v1.7.2
 ---------
 
@@ -297,17 +340,25 @@ I wasn't maintaining release notes back in those glorious days.
 [AnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/AnimScreen.html
 [Animation]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animation.html
 [Animator]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Animator.html
+[AsteroidsDemo]: https://github.com/threerings/tripleplay/blob/master/demo/core/src/main/java/tripleplay/demo/entity/AsteroidsDemo.java
 [AxisLayout.Policy]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/AxisLayout.Policy.html
 [AxisLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/AxisLayout.html
 [Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Background.html
+[Bag]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Bag.html
+[Behavior]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Behavior.html
+[BinaryFlumpLoader]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/BinaryFlumpLoader.html
 [BorderLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/BorderLayout.html
+[Box]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Box.html
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
+[Composite]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Composite.html
 [Constraints]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Constraints.html
+[Container]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Container.html
 [Deflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Deflater.html
 [Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
 [DestroyableList]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DestroyableList.html
 [Destroyable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Destroyable.html
+[DoubleTapper]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DoubleTapper.html
 [Element]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Element.html
 [Field]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Field.html
 [Flicker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Flicker.html
@@ -317,10 +368,12 @@ I wasn't maintaining release notes back in those glorious days.
 [Hud]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Hud.html
 [Icon]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icon.html
 [Icons]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Icons.html
+[ImageButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ImageButton.html
 [Image]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Image.html
 [Inflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Inflater.html
 [Insets]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/util/Insets.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
+[JsonLoader]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/JsonLoader.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
 [Layers]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Layers.html
@@ -329,11 +382,13 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger.PlayNImpl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.PlayNImpl.html
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
 [LongPressButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/LongPressButton.html
+[Movie]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/Movie.html
 [MultiClip]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiClip.html
 [MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
 [NativeTextField]: http://threerings.github.com/tripleplay/apidocs/tripleplay/platform/NativeTextField.html
 [PackedFrames]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/PackedFrames.html
 [Paintable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Paintable.html
+[PlayMovie]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/PlayMovie.html
 [Playable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/Playable.html
 [Pointer.Listener]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Pointer.Listener.html
 [Ref]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Ref.html
@@ -349,11 +404,14 @@ I wasn't maintaining release notes back in those glorious days.
 [Slider]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Slider.html
 [SoundBoard]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/SoundBoard.html
 [Style]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.html
+[StyledText]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/StyledText.html
 [SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
+[Tapper]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Tapper.html
 [TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextConfig.html
+[TextStyle]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextStyle.html
 [TexturePacker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TexturePacker.html
 [Timer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Timer.html
 [TogglableTextWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/TogglableTextWidget.html
