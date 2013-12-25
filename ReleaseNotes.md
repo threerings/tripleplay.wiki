@@ -20,7 +20,7 @@ TPUI
 * Added [Style.TextEffect] `GRADIENT`.
 
 TPEntity:
-* Added an entity system. See [AsteroidsDemo] for example usage.
+* Added [TPEntity] entity system. See [AsteroidsDemo] for example usage.
 
 TPAnim:
 * Added [AnimBuilder] `destroy(Destroyable)`, `emit(Signal,value)`.
@@ -411,6 +411,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Style]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.html
 [StyledText]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/StyledText.html
 [SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
+[TPEntity]: http://threerings.github.io/tripleplay/apidocs/tripleplay/entity/package-summary.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
