@@ -10,14 +10,14 @@ TPUI
 * Revamped the way interaction is handled. This is only relevant if you extend TPUI widgets with
   custom interactions or create your own TPUI widgets. See [Behavior] for details.
 * Added [ImageButton], a button that uses images for its up and down state.
-* Factored "parent"-ness into [Container] (out of `Elements`) plus [Container] `Mutable`.
+* Factored "parent"-ness into [Container] (out of `Elements`) plus [Container.Mutable].
 * Added [Box] a container that contains zero or one widgets.
 * Added [Insets] `adjust`.
 * Added [Composite] for widgets that are composed of other widgets. Made [Tabs] and [Scroller] into
   `Composite`s.
 * Added [MenuHost] `deactivate`.
-* Added [Scroller] `BAR_FADE_SPEED`, `BAR_TOP_ALPHA` and `BAR_TYPE` styles.
-* Added [Style] `TextEffect.GRADIENT`.
+* Added [Scroller] `BAR_TYPE` style.
+* Added [Style.TextEffect] `GRADIENT`.
 
 TPEntity:
 * Added an entity system. See [AsteroidsDemo] for example usage.
@@ -347,12 +347,14 @@ I wasn't maintaining release notes back in those glorious days.
 [Bag]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Bag.html
 [Behavior]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Behavior.html
 [BinaryFlumpLoader]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/BinaryFlumpLoader.html
+[BitVec]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/BitVec.html
 [BorderLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/BorderLayout.html
 [Box]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Box.html
 [Button]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Button.html
 [CheckBox]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/CheckBox.html
 [Composite]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Composite.html
 [Constraints]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Constraints.html
+[Container.Mutable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Container.Mutable.html
 [Container]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Container.html
 [Deflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Deflater.html
 [Demo]: http://threerings.github.com/tripleplay/widgetdemo.html
@@ -373,6 +375,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Inflater]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Inflater.html
 [Insets]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/util/Insets.html
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
+[Interpolator]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Interpolator.html
 [JsonLoader]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/JsonLoader.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
@@ -382,6 +385,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger.PlayNImpl]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.PlayNImpl.html
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
 [LongPressButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/LongPressButton.html
+[MenuHost]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/MenuHost.html
 [Movie]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/Movie.html
 [MultiClip]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiClip.html
 [MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
@@ -403,12 +407,14 @@ I wasn't maintaining release notes back in those glorious days.
 [SizableWidget]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/SizableWidget.html
 [Slider]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Slider.html
 [SoundBoard]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/SoundBoard.html
+[Style.TextEffect]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.TextEffect.html
 [Style]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Style.html
 [StyledText]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/StyledText.html
 [SyncDB]: http://threerings.github.com/tripleplay/apidocs/tripleplay/syncdb/SyncDB.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout.Column]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.Column.html
 [TableLayout]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/layout/TableLayout.html
+[Tabs]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Tabs.html
 [Tapper]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Tapper.html
 [TextConfig]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextConfig.html
 [TextStyle]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/TextStyle.html
