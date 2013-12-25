@@ -38,7 +38,7 @@ TPUtil:
 * Added [Tapper] and [DoubleTapper] for simple interaction handling on a layer.
 * Added [Interpolator] `applyClamp` which ought to be the default but that would cause too much
   trouble.
-* Added [Interpolator] `bounceOut` and `easeOutElastic`.
+* Added [Interpolator] `BOUNCE_OUT` and `EASE_OUT_ELASTIC`.
 * Fixed issue with empty string in [TypedStorage] `setFor`, handle removals from said sets.
 * Added [Bag], an unordered collection that may contain duplicates. Optimized for speed.
 * Added [BitVec], a bit set like `java.util.BitSet` (Java's BitSet doesn't work in GWT).
