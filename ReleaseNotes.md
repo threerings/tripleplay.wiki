@@ -3,6 +3,19 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.8.5
+---------
+
+TPUI
+* Added support for using a custom [EffectRenderer] via [Style] `TEXT_EFFECT`.
+* Added [TextStyle] `withEffect`.
+* Added [AnimBuilder] `tween(XYValue)`.
+* Added [Background] `tiledImage`.
+* Fixed issue with auto-shrinking and preferred size calculation.
+
+TPUtil
+* Added [JsonUtil] `toString`.
+
 TP v1.8
 -------
 
@@ -361,6 +374,7 @@ I wasn't maintaining release notes back in those glorious days.
 [DestroyableList]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DestroyableList.html
 [Destroyable]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Destroyable.html
 [DoubleTapper]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/DoubleTapper.html
+[EffectRenderer]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/EffectRenderer.html
 [Element]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Element.html
 [Field]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Field.html
 [Flicker]: http://threerings.github.com/tripleplay/apidocs/tripleplay/anim/Flicker.html
@@ -377,6 +391,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Interface]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Interface.html
 [Interpolator]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Interpolator.html
 [JsonLoader]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/JsonLoader.html
+[JsonUtil]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/JsonUtil.html
 [Keyboard]: http://docs.playn.googlecode.com/git/javadoc/playn/core/Keyboard.html
 [Label]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Label.html
 [Layers]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Layers.html
