@@ -69,7 +69,7 @@ thing is to add two member variables to hold the screen and control timing:
     private final Clock.Source clock = new Clock.Source(UPDATE_RATE);
     private final ScreenStack screens = new ScreenStack();
 
-The rest of the code just updates those two objects.
+Even if your app only has one screen class, the ScreenStack takes care of calling the screen's life cycle methods at the right time. The rest of the code just updates those two objects.
 
     @Override
     public void init() {
@@ -101,4 +101,4 @@ use all the classes.
 [buttonDemo]: https://github.com/donkirkby/playn-ui-tutorial/blob/with-screen-stack/core/src/main/java/com/github/donkirkby/playnuitutorial/core/ButtonDemoScreen.java
 [tutorialApp]: https://github.com/donkirkby/playn-ui-tutorial/blob/with-screen-stack/core/src/main/java/com/github/donkirkby/playnuitutorial/core/TutorialApp.java
 [readme]: https://github.com/threerings/tripleplay#gwthtml5
-[tpdemo]: https://github.com/threerings/tripleplay/tree/master/demo/core/src/main/java/tripleplay/demo
+[tpdemo]: http://threerings.github.io/tripleplay/widgetdemo.html
