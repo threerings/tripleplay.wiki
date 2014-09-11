@@ -98,7 +98,7 @@ use all the classes.
 [starting]: https://code.google.com/p/playn/wiki/GettingStarted
 [sdk]: https://developer.android.com/sdk/index.html
 [lifecycle]: http://wiki.eclipse.org/M2E_plugin_execution_not_covered
-[buttonDemo]: https://github.com/donkirkby/playn-ui-tutorial/blob/with-screen-stack/core/src/main/java/com/github/donkirkby/playnuitutorial/core/ButtonDemoScreen.java
-[tutorialApp]: https://github.com/donkirkby/playn-ui-tutorial/blob/with-screen-stack/core/src/main/java/com/github/donkirkby/playnuitutorial/core/TutorialApp.java
+[buttonDemo]: https://github.com/donkirkby/playn-ui-tutorial/blob/master/core/src/main/java/com/github/donkirkby/playnuitutorial/core/ButtonDemoScreen.java
+[tutorialApp]: https://github.com/donkirkby/playn-ui-tutorial/blob/master/core/src/main/java/com/github/donkirkby/playnuitutorial/core/TutorialApp.java
 [readme]: https://github.com/threerings/tripleplay#gwthtml5
 [tpdemo]: http://threerings.github.io/tripleplay/widgetdemo.html
