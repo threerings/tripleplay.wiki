@@ -3,6 +3,35 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v1.9
+-------
+
+TPUI
+* Added new [Icons] `Aggregated` along with `Scaled` and `Offset` wrappers.
+* Added [Icons] `solid`.
+* Added [Root] `validated` signal. Emitted when root is validated.
+
+TPAnim
+* Added [Animation] `Handle.complete` to force-complete an animation early.
+* Added [Flicker] `stop` and `freeze`.
+* [Interpolator] API simplification and improvement.
+
+TPGame
+* Added [ScreenSpace]. It's like [ScreenStack] but uses a 2D navigation metaphor.
+
+TPSound
+* Fixed NPE when rapid-fire toggling [SoundBoard] mute.
+
+TPFlump
+* Added [Movie] `labelPassed` signal.
+* Added `ConvertFlumpLibsMojo` Maven plugin to `tripleplay-tools`.
+
+TPPlatform
+* Eliminated dependency on Guava.
+
+TPUtil
+* [Logger] `format` now takes a prefix message.
+
 TP v1.8.5
 ---------
 
@@ -413,6 +442,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Ref]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Ref.html
 [Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
+[ScreenSpace]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenSpace.html
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
 [ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.html
 [Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/Screen.html
