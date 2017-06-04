@@ -3,6 +3,11 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0
+-------
+
+* All implementations updated to work with new PlayN 2.0 APIs.
+
 TP v1.9
 -------
 
