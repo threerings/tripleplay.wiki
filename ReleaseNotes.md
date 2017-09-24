@@ -3,6 +3,21 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0.1
+---------
+
+TPGame
+* Added `sizeValue` to [ScreenSpace.Screen] and [ScreenStack.Screen]. This allows code to react to
+  the size of the screen changing (due to device orientation change).
+* Fixed issue with [ImageButton] using images before they finished loading.
+
+TPUI
+* Exposed [XYFlicker] in [Scroller] to make it easier to tune its parameters.
+
+TPDemo
+* Split the Java demo into a separate demo per Java backend.
+* Added demo of new layer debug rectangle rendering (press `d` key in demo).
+
 TP v2.0
 -------
 
@@ -447,7 +462,9 @@ I wasn't maintaining release notes back in those glorious days.
 [Ref]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Ref.html
 [Root]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Root.html
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
+[ScreenSpace.Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenSpace.Screen.html
 [ScreenSpace]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenSpace.html
+[ScreenStack.Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Screen.html
 [ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
 [ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.html
 [Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/Screen.html
@@ -478,3 +495,4 @@ I wasn't maintaining release notes back in those glorious days.
 [UIAnimScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIAnimScreen.html
 [UIScreen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/UIScreen.html
 [ValueLabel]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ValueLabel.html
+[XYFlicker]: http://threerings.github.io/tripleplay/apidocs/tripleplay/ui/util/XYFlicker.html
