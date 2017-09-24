@@ -464,8 +464,8 @@ I wasn't maintaining release notes back in those glorious days.
 [Scale9Background]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/bgs/Scale9Background.html
 [ScreenSpace.Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenSpace.Screen.html
 [ScreenSpace]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenSpace.html
-[ScreenStack.Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Screen.html
-[ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreeStack.Transition.html
+[ScreenStack.Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.Screen.html
+[ScreenStack.Transition]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.Transition.html
 [ScreenStack]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/ScreenStack.html
 [Screen]: http://threerings.github.com/tripleplay/apidocs/tripleplay/game/Screen.html
 [Scroller]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/Scroller.html
