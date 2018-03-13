@@ -3,6 +3,19 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0.2
+---------
+
+TPUI
+* Added `ELLIPSIZE` [Style] which truncates text with three dots.
+* Added `MIN_FONT_SIZE` [Style] for use with `AUTO_SHRINK`. This used to be hard coded.
+* Added `BAR_ON_BACKGROUND` style for use with [Slider].
+* Added [ModalShadow] helper class for making UI below a modal dialog inactive.
+
+TPGame
+* Fixed issue with [ScreenSpace] constructor.
+* [ScreenStack] constructor now requires `Game` reference.
+
 TP v2.0.1
 ---------
 
@@ -450,6 +463,7 @@ I wasn't maintaining release notes back in those glorious days.
 [Logger]: http://threerings.github.com/tripleplay/apidocs/tripleplay/util/Logger.html
 [LongPressButton]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/LongPressButton.html
 [MenuHost]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/MenuHost.html
+[ModalShadow]: http://threerings.github.com/tripleplay/apidocs/tripleplay/ui/ModalShadow.html
 [Movie]: http://threerings.github.com/tripleplay/apidocs/tripleplay/flump/Movie.html
 [MultiClip]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiClip.html
 [MultiSound]: http://threerings.github.com/tripleplay/apidocs/tripleplay/sound/MultiSound.html
