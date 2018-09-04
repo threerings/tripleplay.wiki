@@ -3,6 +3,18 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0.4
+---------
+
+TPUI
+* [Box] `set` now removes its element from its parent before adding.
+* Fixed `TextWidget` issue with `ICON_CUDDLE` if there is no text.
+
+TP v2.0.3
+---------
+
+* Bogus release to fix problems with publishing 2.0.2 release. Yay.
+
 TP v2.0.2
 ---------
 
