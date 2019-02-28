@@ -3,6 +3,19 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0.5
+---------
+
+TPUI
+* [Element] better handles alignment of UI elements to "natural" pixel grid on scaled displays.
+  Previously we rounded to nearest logical pixel, but this may not align with a physical pixel on
+  displays with non-integral scale factor (many Android displays). Now we no longer round
+  coordinates, but instead at UI validation time use the new `Scaled.roundToNearestPixel` method to
+  align UI elements to actual physical pixels.
+* [Scroller] also uses new scaled display aware rounding to avoid positioning clipped UI on
+  non-integral physical pixel.
+
+
 TP v2.0.4
 ---------
 
