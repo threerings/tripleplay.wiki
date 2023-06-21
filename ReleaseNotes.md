@@ -3,6 +3,35 @@ Release Notes
 
 * The complete list of [API changes] for the most recent release is available.
 
+TP v2.0.8
+---------
+
+Thanks to various external contributors for these patches.
+
+TPUI
+* [Element] now allows layout constraints to be replaced.
+* Fixed layout issues when contents of [Button], for example, shrink.
+* Fixed issue with velocity calculations in [XYFlicker].
+
+TP v2.0.7
+---------
+
+Skipped due to upstream PlayN release problems.
+
+TP v2.0.6
+---------
+
+Thanks to various external contributors for these patches.
+
+TPUI
+* [Element]s are now properly invalidated when they are moved.
+* Added support for adjusting interline spacing via `Style.LINE_SPACING`.
+* [ModalShadow] now emits a signal when it is clicked.
+* Added support for repeating background sections (instead of scaling) to `Scale9Background`.
+* [Element]'s internal layer is now set to the element's size.
+* [BorderLayout] now supports setting its gaps after construction.
+* Fixed issues with alignment to physical pixels when sibling elements are invalidated.
+
 TP v2.0.5
 ---------
 
